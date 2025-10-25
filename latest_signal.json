@@ -1,0 +1,16 @@
+{
+  "regime": "bull",
+  "regime_conf": 0.94,
+  "as_of": "2024-10-24 20:00:00",
+  "model_accuracy": 0.9429,
+  "hints": {
+    "momentum": "strong",
+    "volatility": "moderate"
+  },
+  "metadata": {
+    "model": "LSTM Ensemble",
+    "data_source": "Polygon.io + Unusual Whales",
+    "training_samples": 365,
+    "last_trained": "2024-10-24 08:00:00"
+  }
+}
